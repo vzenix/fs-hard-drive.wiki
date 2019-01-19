@@ -1,6 +1,8 @@
 # About
 
-TBD
+This method allow to read from JavaScript a list of hard disk devices mounted into operating system.
+
+It's work in Linux, MAX or Windows.
 
 # Code sample
 
