@@ -1,34 +1,36 @@
-# About
+# Acerac de
 
-TBD
+Este método permite desde JavaScript obtener un listado con todos los discos duros montados en la máquina local.
 
-# Code sample
+Funciona en Linux, MAX y Windows.
 
-`
+# Código de ejemplo
+
+```
 const lsDevices = require('fs-hard-drive').lsDevice;
 lsDevices()
     .then(function (value) {
-        console.err(value);
+        console.log(value);
     })
     .catch((err) => {
         console.err(err);
     });
 
-`
+```
 
-# Definitions
+# Definiciones
 
-When the method "then" launch de function pass as parameter an array of objects "Device":
+Cuando se invoca al método "then" se ejecuta la función con una parámetro compuesto un array de objetos "Device"
 
-## "Device" (object)
+## Device (objeto)
 
-* drive_type: DriveType Object (doesn't work in linux or MAC, only Windows)
-* caption: in windows "C:", in linux path
-* description: Descriptio from system of device
+* drive_type: DriveType (no funciona correctamente en linux o MAX, en estos siempre valdrá 0)
+* caption: en windows "C:", en linux el path
+* description: Descripción del sistema
 * file_system: "FAT32", "NTFS", "EXT4", ...
-* size: Max size avilable in bytes
-* free_space: Free space available in bytes
-* so: Native information from sysmtem
+* size: Tamaño máximo del disco en bytes
+* free_space: Espacio disponible en bytes
+* so: Información nativa del sistema operativo retornada por el comando de consulta.
 
 ## DriveType (enum)
 
