@@ -4,5 +4,5 @@
 
 # Español
 
-* [Inicio](https://github.com/vzenix/fs-hard-drive/wiki)
+* [Inicio](https://github.com/vzenix/fs-hard-drive/wiki/ES_Inicio)
 
