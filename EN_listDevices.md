@@ -8,7 +8,7 @@ TBD
 const lsDevices = require('fs-hard-drive').lsDevice;
 lsDevices()
     .then(function (value) {
-        console.err(value);
+        console.log(value);
     })
     .catch((err) => {
         console.err(err);
