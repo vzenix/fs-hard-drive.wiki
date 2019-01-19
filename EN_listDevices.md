@@ -24,7 +24,7 @@ When the method "then" launch de function pass as parameter an array of objects 
 
 ## Device (object)
 
-* drive_type: DriveType Object (in linux or MAC it's equal to 0 all time, only works on Windows)
+* drive_type: DriveType enum (in linux or MAC it's equal to 0 all time, only works on Windows)
 * caption: in windows "C:", in linux path
 * description: Description from system of device
 * file_system: "FAT32", "NTFS", "EXT4", ...
