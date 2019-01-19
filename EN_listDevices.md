@@ -20,7 +20,7 @@ lsDevices()
 
 When the method "then" launch de function pass as parameter an array of objects "Device":
 
-## "Device" (object)
+## Device (object)
 
 * drive_type: DriveType Object (doesn't work in linux or MAC, only Windows)
 * caption: in windows "C:", in linux path
