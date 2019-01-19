@@ -1,4 +1,4 @@
-# Acerac de
+# Acerca de
 
 Este método permite desde JavaScript obtener un listado con todos los discos duros montados en la máquina local.
 
