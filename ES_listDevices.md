@@ -4,4 +4,40 @@ TBD
 
 # Code sample
 
-TBD
+`
+const lsDevices = require('fs-hard-drive').lsDevice;
+lsDevices()
+    .then(function (value) {
+        console.err(value);
+    })
+    .catch((err) => {
+        console.err(err);
+    });
+
+`
+
+# Definitions
+
+When the method "then" launch de function pass as parameter an array of objects "Device":
+
+## "Device" (object)
+
+* drive_type: DriveType Object (doesn't work in linux or MAC, only Windows)
+* caption: in windows "C:", in linux path
+* description: Descriptio from system of device
+* file_system: "FAT32", "NTFS", "EXT4", ...
+* size: Max size avilable in bytes
+* free_space: Free space available in bytes
+* so: Native information from sysmtem
+
+## DriveType (enum)
+
+* Unknown: 0
+* NoRootDirectory: 1
+* RemovableDisk: 2
+* LocalDisk: 3
+* NetworkDrive: 4
+* CompactDisc: 5
+* RAMDisk: 6
+
+
