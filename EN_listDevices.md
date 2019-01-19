@@ -26,7 +26,7 @@ When the method "then" launch de function pass as parameter an array of objects 
 
 * drive_type: DriveType Object (doesn't work in linux or MAC, only Windows)
 * caption: in windows "C:", in linux path
-* description: Descriptio from system of device
+* description: Description from system of device
 * file_system: "FAT32", "NTFS", "EXT4", ...
 * size: Max size avilable in bytes
 * free_space: Free space available in bytes
