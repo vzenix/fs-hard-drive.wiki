@@ -12,6 +12,7 @@
 # Español
 
 * [Inicio](https://github.com/vzenix/fs-hard-drive/wiki/ES_Inicio)
+* Funciones
 * * [Listar dispositivos](ES_listDevices)
 * * [Arbol de directorios y binarios](ES_scanFolders)
 * * [Herramientas](ES_Utils)
