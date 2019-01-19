@@ -1,3 +1,3 @@
 # English guide
 
-[https://github.com/vzenix/fs-hard-drive/wiki Home]
+* [Home](https://github.com/vzenix/fs-hard-drive/wiki)
