@@ -1,6 +1,7 @@
 # English
 
 * [Home](https://github.com/vzenix/fs-hard-drive/wiki)
+* [Install and use](EN_Install)
 * Functionalities
 * * [List devices](EN_listDevices)
 * * [Scan files and folder tree](EN_scanFolders)
@@ -12,6 +13,7 @@
 # Español
 
 * [Inicio](https://github.com/vzenix/fs-hard-drive/wiki/ES_Inicio)
+* [Install and use](ES_Install)
 * Funciones
 * * [Listar dispositivos](ES_listDevices)
 * * [Arbol de directorios y binarios](ES_scanFolders)
