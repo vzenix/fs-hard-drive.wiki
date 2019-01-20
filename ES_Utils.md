@@ -34,7 +34,6 @@ console.log(Utils.prettySize(1000, Utils.Magnitudes.DECIMAL)); // Print '1kB'
 Listado de potencias de tamaño de disco.
 
 ```
-/*
 ---------------------------------------------------
                 decimal                 binary
 ---------------------------------------------------
@@ -47,6 +46,5 @@ exabyte (EB) 	101^8 	exbibyte (EiB) 	2^60
 zettabyte (ZB) 	102^1 	zebibyte (ZiB) 	2^70
 yottabyte (YB) 	102^4 	yobibyte (YiB) 	2^80
 ---------------------------------------------------
- */
 ```
 
