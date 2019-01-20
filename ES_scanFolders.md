@@ -1,6 +1,6 @@
 # About
 
-Este método permite leer desde javascript el arbol de directorios comenzando desde un directorio, si seleccionas la raiz del sistema tienes que tener en cuenta que dependiendo del número de directorios y ficheros el scan puede tomarse algunos minutos en completarse.
+Este método permite leer desde javascript el arbol de directorios comenzando desde un directorio, si seleccionas la raiz del sistema tienes que tener en cuenta que dependiendo del número de directorios y ficheros el proceso puede tomarse algunos minutos en completarse.
 
 Funciona en Linux, MAC o Windows.
 
