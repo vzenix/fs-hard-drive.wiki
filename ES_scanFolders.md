@@ -34,17 +34,17 @@ console.log('Other task while scaning is working');
 
 El método retorna un objeto con dos propiedades
 
-* promise: Controla cuando finaliza el scan
-* key: Indice dentro de "scanFoldersInfo" para acceder a la información del scan.
+* promise: Controla cuando finaliza el proceso
+* key: Indice dentro de "scanFoldersInfo" para acceder a la información del proceso.
 
 Dentro de "scanFoldersInfo[key]" se define un objeto "Scan" con el resultado del mismo, puede ser consultado de mientras el proceso avanza.
 
 ## Scan (objeto)
 
-* types: File type count thats appear in the scan
+* types: Contador de tipos de archivos encontrados
 * global: object
-* * files: num files finded
-* * size: size in bytes
+* * files: int
+* * size: int bytes
 * * start: Date object
 * * end: Date object
 * tree: FolderInfo object
