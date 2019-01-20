@@ -11,6 +11,7 @@ Ejemplo de uso:
 
 ```
 const Utils = require('fs-hard-drive').Utils;
+
 console.log(Utils.Magnitudes.BINARY);
 console.log(Utils.Magnitudes.DECIMAL);
 ```
