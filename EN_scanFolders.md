@@ -1,6 +1,6 @@
 # About
 
-This method allow to read from JavaScript a tree directory from an start point, be careful, if yo select the root directory it's method can work several minutes if you have to many folders and files.
+This method allow to read from JavaScript a tree directory from an start point, be careful, if select the root directory it's method can work several minutes if you have to many folders and files.
 
 It's work in Linux, MAX or Windows.
 
