@@ -7,7 +7,7 @@
 * * [Scan files and folder tree](EN_scanFolders)
 * * [Utilities](EN_Utils)
 * [Unit Test](EN_Test)
-* [About](ES_About)
+* [About](EN_About)
 * [Licence](https://github.com/vzenix/fs-hard-drive/blob/master/LICENSE)
 
 # Español
