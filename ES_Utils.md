@@ -7,12 +7,20 @@ Magnitudes para trabajar las potencias.
 * BINARY: 0
 * DECIMAL: 1
 
+Ejemplo de uso:
+
+```
+const Utils = require('fs-hard-drive').Utils;
+console.log(Utils.Magnitudes.BINARY);
+console.log(Utils.Magnitudes.DECIMAL);
+```
+
 ## prettySize (function)
 
 Transforma a lenguaje humano un tamaño en bytes, ejemplo de uso:
 
 ```
-const Utils = require('../../../src/index').Utils;
+const Utils = require('fs-hard-drive').Utils;
 
 console.log(Utils.prettySize(512)); // Print '512 Bytes'
 console.log(Utils.prettySize(1024)); // Print '1KiB'
