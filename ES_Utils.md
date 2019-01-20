@@ -11,20 +11,20 @@ Magnitudes para trabajar las potencias.
 
 Transforma a lenguaje humano un tamaño en bytes, ejemplo de uso:
 
-´´´
+```
 const Utils = require('../../../src/index').Utils;
 
 console.log(Utils.prettySize(512)); // Print '512 Bytes'
 console.log(Utils.prettySize(1024)); // Print '1KiB'
 console.log(Utils.prettySize(1024, Utils.Magnitudes.BINARY)); // Print '1KiB'
 console.log(Utils.prettySize(1000, Utils.Magnitudes.DECIMAL)); // Print '1kB'
-´´´
+```
 
 ## Información complementaria
 
 Listado de potencias de tamaño de disco.
 
-´´´
+```
 /*
 ---------------------------------------------------
                 decimal                 binary
@@ -39,5 +39,5 @@ zettabyte (ZB) 	102^1 	zebibyte (ZiB) 	2^70
 yottabyte (YB) 	102^4 	yobibyte (YiB) 	2^80
 ---------------------------------------------------
  */
-´´´
+```
 
