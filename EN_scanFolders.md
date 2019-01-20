@@ -37,7 +37,7 @@ The method return an object with two properties
 * promise: It's control when scan will be finished
 * key: Define the propertie into scanFoldersInfo for read the scan-data
 
-into scanFoldersInfo[key] is't defined the object "Scan" with the result of it's, can be query while scaning is runing.
+into scanFoldersInfo[key] it's defined the object "Scan" with the result of it's, can be query while scaning is runing.
 
 ## Scan (object)
 
