@@ -8,15 +8,16 @@ It's work in Linux, MAX or Windows.
 
 ```
 
-const scanFolders = require('fs-hard-drive').scanFolders;
-const scanFoldersInfo = require('fs-hard-drive').scanFoldersInfo;
+const fs = require('fs');
+const { scanFolders } = require('fs-hard-drive');
+const { scanFoldersInfo } = require('fs-hard-drive');
 
-let test = scanFolders('C:\\folder');
+let test = scanFolders('D:\\LSF\\_doujin\\_revisar');
 
 test
         .promise
         .then(() => {
-            let testParsed = JSON.stringify(exports.scanFoldersInfo[test.key]);
+            let testParsed = JSON.stringify(scanFoldersInfo[test.key]);
             fs.writeFile('sample.json', testParsed, function (err) {
                 if (err) throw err;
                 console.log('Result saved!');
