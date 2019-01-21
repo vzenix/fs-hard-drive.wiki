@@ -12,7 +12,7 @@ const fs = require('fs');
 const { scanFolders } = require('fs-hard-drive');
 const { scanFoldersInfo } = require('fs-hard-drive');
 
-let test = scanFolders('D:\\LSF\\_doujin\\_revisar');
+let test = scanFolders('D:\\demofolder');
 
 test
         .promise
