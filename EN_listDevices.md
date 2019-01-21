@@ -7,7 +7,7 @@ It's work in Linux, MAX or Windows.
 # Code sample
 
 ```
-const { lsDevices  } = require('fs-hard-drive');
+const { lsDevices } = require('fs-hard-drive');
 lsDevices()
     .then(function (value) {
         console.log(value);
